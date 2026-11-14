@@ -55,7 +55,8 @@ minute with a receipt or a refusal. The lecturer maintains `roster.json`, `deadl
    `"version": "2.1.0"` and a `runs` list, and a repository without the branch `lab5/canary` (push it first). A
    `sarif` receipt is not a submission: it never counts toward the three attempts. A few minutes later the course
    answers on the same issue with `itsmlab labels` and your labels (or `itsmlab labels refused` and the reasons);
-   the first receipt that gets labels is the one graded, and a later `sarif` receipt is answered but not graded.
+   labels are revealed on the first valid receipt only; a later valid `sarif` receipt is answered `itsmlab labels
+   already revealed` and is graded instead when the submission carries exactly its files (CI-SPEC.md P-25).
 
 The bot reads only the form fields and the account that opened the issue. The issue title is not read.
 
