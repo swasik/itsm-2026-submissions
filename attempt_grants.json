@@ -16,6 +16,10 @@
     "2": {
       "_reason": "One extra Lab 2 attempt for whiperr, granted 26 September 2026 at the lecturer's request (issue 144): the student had misunderstood how the attempt cap works and spent all three attempts before L2-CORE-6 could pass, and attempt 4 was refused (issue 152).",
       "whiperr": 1
+    },
+    "5": {
+      "_reason": "One extra Lab 5 attempt for KapinioxD, granted 28 November 2026 at the lecturer's decision: all three attempts (#468-#470) failed Core only on checks the student was working to understand and fix (last one: L5-CORE-5.06, tool id taken from the file name instead of tool.driver.name, P-15). The lecturer will grant the same to any other student who asks. The grant does not move corrections_due: a receipt after Saturday 28 November 2026, 08:00:00 is late and carries the late penalty.",
+      "KapinioxD": 1
     }
   }
 }
